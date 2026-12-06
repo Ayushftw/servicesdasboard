@@ -1,0 +1,4 @@
+{
+  "compilerOptions": { "composite":true, "tsBuildInfoFile":"./node_modules/.cache/tsconfig.server.tsbuildinfo", "target":"ES2022", "module":"NodeNext", "moduleResolution":"NodeNext", "strict":true, "esModuleInterop":true, "skipLibCheck":true, "outDir":"dist-server", "rootDir":"server/src", "types":["node"], "resolveJsonModule":true },
+  "include":["server/src/**/*.ts"]
+}
